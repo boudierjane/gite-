@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mon Gîte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">MON GÎTE</a>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="gite.html">Le gîte</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="avis.html">Avis</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- EN-TÊTE -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <p class="contact-subtitle">NOUS SOMMES À VOTRE ÉCOUTE</p>
+                <h1>Contactez-nous</h1>
+                <p>
+                    Une question sur le gîte ou votre séjour ?
+                    Nous serons ravis de vous répondre.
+                </p>
+            </div>
+        </section>
+
+        <!-- LES TROIS CARTES -->
+        <section class="contact-section" id="contact-infos">
+
+            <div class="contact-heading">
+                <p class="contact-subtitle">RESTONS EN CONTACT</p>
+                <h2>Comment nous joindre ?</h2>
+                <p>Retrouvez toutes les informations utiles pour nous contacter.</p>
+            </div>
+
+            <div class="contact-info-grid">
+
+                <!-- CARTE ADRESSE -->
+                <a
+                    class="contact-info-card"
+                    href="https://www.google.com/maps/search/?api=1&query=101+Rue+du+Th%C3%A9%C3%A2tre%2C+Dou%C3%A9-en-Anjou%2C+France"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <div class="contact-icon">01</div>
+                    <h3>Notre adresse</h3>
+                    <p>101 Rue du Théâtre<br>Doué-en-Anjou, France</p>
+                    <span class="contact-text-link">Voir sur Google Maps →</span>
+
+                </a>
+
+                <!-- CARTE RÉSERVATION -->
+                <a
+                    class="contact-info-card"
+                    href="reservation.html">
+
+                    <div class="contact-icon">02</div>
+                    <h3>Votre séjour</h3>
+                    <p>Une question concernant les disponibilités ou une réservation ?</p>
+                    <span class="contact-text-link">Réserver un séjour →</span>
+
+                </a>
+
+                <!-- CARTE MESSAGE -->
+                <a
+                    class="contact-info-card"
+                    href="#contactForm">
+
+                    <div class="contact-icon">03</div>
+                    <h3>Un renseignement</h3>
+                    <p>Utilisez notre formulaire pour nous envoyer votre message.</p>
+                    <span class="contact-text-link">Nous écrire →</span>
+
+                </a>
+
+            </div>
+        </section>
+
+        <!-- FORMULAIRE -->
+        <section class="contact-form-section">
+
+            <div class="contact-form-intro">
+                <p class="contact-subtitle">ÉCRIVEZ-NOUS</p>
+                <h2>Envoyez-nous un message</h2>
+                <p>Nous serons heureux de répondre à vos questions.</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <div class="contact-input-group">
+                    <label for="nom">Votre nom</label>
+                    <input
+                        type="text"
+                        id="nom"
+                        name="nom"
+                        placeholder="Votre nom"
+                        required>
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="email">Votre adresse e-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemple@email.com"
+                        required>
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="sujet">Sujet</label>
+                    <input
+                        type="text"
+                        id="sujet"
+                        name="sujet"
+                        placeholder="Objet de votre message"
+                        required>
+                </div>
+
+                <div class="contact-input-group">
+                    <label for="message">Votre message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Écrivez votre message ici..."
+                        rows="6"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Envoyer le message
+                </button>
+
+                <p id="contactMessage" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- CARTE GOOGLE MAPS -->
+        <section class="contact-map-section">
+
+            <div class="contact-form-intro">
+                <p class="contact-subtitle">NOUS TROUVER</p>
+                <h2>Notre emplacement</h2>
+                <p>Retrouvez notre gîte à Doué-en-Anjou.</p>
+            </div>
+
+            <div class="contact-map">
+                <iframe
+                    src="https://www.google.com/maps?q=101%20Rue%20du%20Th%C3%A9%C3%A2tre%2C%20Dou%C3%A9-en-Anjou%2C%20France&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localisation du gîte sur Google Maps">
+                </iframe>
+            </div>
+
+            <div style="text-align:center; margin:30px auto;">
+                <a
+                    href="https://www.google.com/maps/dir/?api=1&destination=101+Rue+du+Th%C3%A9%C3%A2tre%2C+Dou%C3%A9-en-Anjou%2C+France"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-directions">
+
+                    Ouvrir dans Google Maps →
+
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <p>© 2026 MON GÎTE - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        const contactForm = document.getElementById("contactForm");
+
+        if (contactForm) {
+            contactForm.addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                document.getElementById("contactMessage").textContent =
+                    "Le formulaire est prêt, mais l'envoi réel des messages n'est pas encore configuré.";
+
+                contactForm.reset();
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1091 @@
+
+/* =====================================================
+   MON GÎTE - FEUILLE DE STYLE COMPLÈTE
+   Design élégant : vert, crème et doré
+===================================================== */
+
+/* =====================================================
+   1. VARIABLES
+===================================================== */
+
+:root {
+    --green: #244b3d;
+    --green-dark: #18372d;
+    --green-light: #527966;
+    --gold: #c9a66b;
+    --background: #f7f8f5;
+    --cream: #f0eee6;
+    --text: #26352e;
+    --muted: #778078;
+    --white: #ffffff;
+    --border: #e4e8e1;
+    --shadow: 0 10px 35px rgba(24, 55, 45, 0.08);
+}
+
+/* =====================================================
+   2. BASE
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+/* =====================================================
+   3. NAVIGATION
+===================================================== */
+
+.navbar,
+.header {
+    width: 100%;
+    min-height: 82px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--white);
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--green-dark);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.navbar nav,
+.header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.navbar nav a,
+.header nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.header nav a:hover,
+.navbar nav a.active,
+.header nav a.active {
+    color: var(--gold);
+}
+
+.header-btn {
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* =====================================================
+   4. BOUTONS
+===================================================== */
+
+.btn,
+.primary-btn,
+.secondary-btn,
+.header-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn,
+.primary-btn {
+    background: var(--green);
+    color: var(--white);
+    padding: 14px 25px;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.btn:hover,
+.primary-btn:hover {
+    background: var(--green-dark);
+    border-color: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: transparent;
+    color: var(--green);
+    padding: 13px 24px;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.secondary-btn:hover {
+    background: var(--green);
+    color: white;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+/* =====================================================
+   5. ACCUEIL - HERO
+===================================================== */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(14, 39, 29, 0.82),
+            rgba(14, 39, 29, 0.25)
+        ),
+        url("images/gite-cover.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.12;
+    margin: 20px 0;
+    color: white;
+}
+
+.hero p {
+    max-width: 550px;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 30px;
+}
+
+/* =====================================================
+   6. RECHERCHE DE SÉJOUR
+===================================================== */
+
+.search-box {
+    width: min(1000px, 90%);
+    margin: -55px auto 70px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    align-items: end;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+.field input,
+.field select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: #fcfdfb;
+    color: var(--text);
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: var(--green);
+}
+
+/* =====================================================
+   7. SECTIONS
+===================================================== */
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading .subtitle,
+.subtitle {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: var(--green-dark);
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* =====================================================
+   8. CARTES DE PRÉSENTATION
+===================================================== */
+
+.cards {
+    width: min(1150px, 90%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card,
+.property-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.card {
+    padding: 30px;
+}
+
+.card:hover,
+.property-card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3,
+.property-info h3 {
+    color: var(--green-dark);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+/* =====================================================
+   9. CARTE DU GÎTE
+===================================================== */
+
+.property-card {
+    max-width: 850px;
+    margin: auto;
+}
+
+.photo-placeholder {
+    min-height: 280px;
+    background: var(--cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--muted);
+    overflow: hidden;
+}
+
+.photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+}
+
+.property-info {
+    padding: 28px;
+}
+
+.property-info p {
+    color: var(--muted);
+}
+
+.availability-label {
+    display: inline-block;
+    color: var(--green);
+    background: #eaf1eb;
+    border-radius: 30px;
+    padding: 6px 13px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.price {
+    color: var(--green);
+    font-size: 23px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+/* =====================================================
+   10. ÉQUIPEMENTS
+===================================================== */
+
+.features,
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.features {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.equipment-grid {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.equipment-card {
+    padding: 25px 15px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+    color: var(--green-dark);
+    font-weight: 600;
+    box-shadow: var(--shadow);
+}
+
+/* =====================================================
+   11. GALERIE PHOTOS
+===================================================== */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+}
+
+/* =====================================================
+   12. PAGE DE PRÉSENTATION
+===================================================== */
+
+.page-hero {
+    min-height: 300px;
+    padding: 75px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(24,55,45,0.78), rgba(24,55,45,0.78)),
+        url("images/gite-cover.jpg") center/cover no-repeat;
+}
+
+.page-hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 12px;
+    color: white;
+}
+
+.page-hero p {
+    color: rgba(255,255,255,0.85);
+}
+
+/* =====================================================
+   13. RÉSERVATION
+===================================================== */
+
+.booking-card {
+    width: min(750px, 90%);
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.booking-card h2 {
+    color: var(--green-dark);
+    margin-bottom: 25px;
+}
+
+.booking-card .field {
+    margin-bottom: 20px;
+}
+
+.booking-card input,
+.booking-card select,
+.booking-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.booking-card textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.booking-result,
+.notice {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+    background: #eef4ef;
+    color: var(--green-dark);
+}
+
+/* =====================================================
+   14. FORMULAIRES GÉNÉRAUX
+===================================================== */
+
+.form,
+.form-container {
+    width: min(700px, 90%);
+    margin: 35px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.form label,
+.form-container label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+.form input,
+.form input,
+.form select,
+.form textarea,
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    outline: none;
+    background: #fcfdfb;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus,
+.form-container input:focus,
+.form-container textarea:focus {
+    border-color: var(--green);
+}
+
+.form button,
+.form-container button {
+    margin-top: 20px;
+}
+
+/* =====================================================
+   15. CARTE DE LOCALISATION GÉNÉRALE
+===================================================== */
+
+.map-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+
+.map-placeholder {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cream);
+    color: var(--muted);
+    text-align: center;
+    padding: 25px;
+}
+
+/* =====================================================
+   16. PAGE CONTACT - HERO
+===================================================== */
+
+.contact-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 39, 29, 0.88),
+            rgba(15, 39, 29, 0.35)
+        ),
+        url("images/gite-cover.jpg") center/cover no-repeat;
+}
+
+.contact-hero-content {
+    max-width: 650px;
+}
+
+.contact-hero-content > span {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.contact-hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.12;
+    margin: 22px 0;
+    color: white;
+}
+
+.contact-hero h1 em {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    color: #e4c99b;
+}
+
+.contact-hero p {
+    max-width: 480px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 30px;
+}
+
+/* =====================================================
+   17. PAGE CONTACT - INFORMATIONS
+===================================================== */
+
+.contact-section,
+.contact-location {
+    padding: 85px 8%;
+}
+
+.contact-heading,
+.contact-form-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.contact-heading h2,
+.contact-form-intro h2 {
+    color: var(--green-dark);
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.contact-heading p,
+.contact-form-intro p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.contact-info-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.contact-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #f3eee4;
+    color: var(--green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 27px;
+}
+
+.contact-info-card h3 {
+    color: var(--green-dark);
+    margin-bottom: 15px;
+}
+
+.contact-info-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+.contact-text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--green);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* =====================================================
+   18. PAGE CONTACT - FORMULAIRE
+===================================================== */
+
+.contact-form-section {
+    background: #f0f2ed;
+    padding: 85px 20px;
+}
+
+.contact-form-intro {
+    margin-bottom: 35px;
+}
+
+.contact-form {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.contact-input-group {
+    margin-bottom: 22px;
+}
+
+.contact-input-group label {
+    display: block;
+    color: var(--green-dark);
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.contact-input-group input,
+.contact-input-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #fcfdfb;
+    color: var(--text);
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-input-group input:focus,
+.contact-input-group textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(36,75,61,0.08);
+}
+
+.contact-input-group textarea {
+    resize: vertical;
+}
+
+.contact-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--green-dark);
+    padding: 15px 27px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-submit:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-2px);
+}
+
+#contactMessage {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* =====================================================
+   19. PAGE CONTACT - CARTE
+===================================================== */
+
+.contact-map {
+    max-width: 1150px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 420px;
+    border: 0;
+}
+
+.contact-directions {
+    max-width: 1150px;
+    margin: 25px auto 0;
+    padding: 25px 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: var(--shadow);
+}
+
+.contact-directions h3 {
+    color: var(--green-dark);
+    margin-bottom: 8px;
+}
+
+.contact-directions p {
+    color: var(--muted);
+}
+
+/* =====================================================
+   20. AVIS
+===================================================== */
+
+.review-card {
+    background: white;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.review-card h3 {
+    color: var(--green-dark);
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    color: var(--muted);
+}
+
+.review-stars {
+    color: var(--gold);
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+/* =====================================================
+   21. ADMINISTRATION
+===================================================== */
+
+.admin-container {
+    width: min(1150px, 90%);
+    margin: 50px auto;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.admin-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.admin-card h3 {
+    color: var(--green-dark);
+}
+
+.admin-card p {
+    color: var(--muted);
+}
+
+.admin-number {
+    color: var(--green);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* =====================================================
+   22. CONTACT ET PIED DE PAGE
+===================================================== */
+
+.contact-section {
+    background: var(--green-dark);
+    color: white;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: rgba(255,255,255,0.8);
+}
+
+.footer {
+    background: var(--green-dark);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    font-size: 23px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: rgba(255,255,255,0.75);
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+/* =====================================================
+   23. RESPONSIVE - TABLETTES
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .navbar,
+    .header {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav,
+    .header nav {
+        gap: 15px;
+    }
+
+    .search-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features,
+    .equipment-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards,
+    .contact-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================================
+   24. RESPONSIVE - TÉLÉPHONES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .navbar,
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 18px 15px;
+    }
+
+    .navbar nav,
+    .header nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .navbar nav a,
+    .header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr;
+        margin-top: -30px;
+        padding: 20px;
+    }
+
+    .cards,
+    .contact-info-grid,
+    .features,
+    .equipment-grid,
+    .gallery,
+    .admin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .booking-card,
+    .form,
+    .form-container {
+        padding: 22px;
+    }
+
+    .contact-hero {
+        min-height: 420px;
+        padding: 60px 7%;
+    }
+
+    .contact-section,
+    .contact-location {
+        padding: 60px 6%;
+    }
+
+    .contact-form-section {
+        padding: 60px 15px;
+    }
+
+    .contact-form {
+        padding: 25px 18px;
+    }
+
+    .contact-directions {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .contact-map iframe {
+        height: 320px;
+    }
+
+    .gallery img {
+        height: 230px;
+    }
+}

@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez notre gîte et préparez votre prochain séjour.">
+    <title>Mon Gîte | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">MON <span>GÎTE</span></a>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="gite.html">Notre gîte</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="avis.html">Avis</a>
+            <a href="contact.html">Contact</a>
+            <a href="connexion.html">Mon compte</a>
+        </nav>
+
+        <a href="reservation.html" class="header-btn">Réserver</a>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+
+        <section class="hero" id="accueil">
+
+            <div class="hero-content">
+                <span class="eyebrow">VOTRE SÉJOUR COMMENCE ICI</span>
+
+                <h1>Une parenthèse de détente dans notre gîte.</h1>
+
+                <p>
+                    Découvrez un lieu accueillant pour vous retrouver,
+                    vous reposer et profiter de vos vacances.
+                </p>
+
+                <a href="gite.html" class="primary-btn">
+                    Découvrir le logement
+                </a>
+            </div>
+
+            <div class="search-box">
+
+                <form id="searchForm">
+
+                    <div class="field">
+                        <label for="arrival">ARRIVÉE</label>
+                        <input type="date" id="arrival" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="departure">DÉPART</label>
+                        <input type="date" id="departure" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="guests">VOYAGEURS</label>
+
+                        <select id="guests">
+                            <option value="1">1 personne</option>
+                            <option value="2" selected>2 personnes</option>
+                            <option value="3">3 personnes</option>
+                            <option value="4">4 personnes</option>
+                            <option value="5">5 personnes</option>
+                            <option value="6">6 personnes</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Rechercher
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- PRESENTATION DU GITE -->
+
+        <section class="section" id="logement">
+
+            <div class="section-heading">
+                <span class="eyebrow">DÉCOUVREZ NOTRE HÉBERGEMENT</span>
+
+                <h2>Un endroit pensé pour votre confort</h2>
+
+                <p>
+                    Profitez d'un hébergement agréable et préparez
+                    un séjour à votre rythme.
+                </p>
+            </div>
+
+            <div class="property-card">
+
+                <div class="photo-placeholder">
+                    <span>Photo du gîte à ajouter</span>
+                </div>
+
+                <div class="property-info">
+
+                    <span class="availability-label">
+                        RÉSERVATION DIRECTE
+                    </span>
+
+                    <h3>Notre gîte</h3>
+
+                    <p>
+                        Un logement accueillant pour profiter
+                        pleinement de votre séjour.
+                    </p>
+
+                    <div class="features">
+                        <span>Logement entier</span>
+                        <span>Confort</span>
+                        <span>Capacité à préciser</span>
+                    </div>
+
+                    <div class="price">
+                        <div>
+                            <strong>Tarif à définir</strong>
+                            <small>Prix par nuit</small>
+                        </div>
+
+                        <a href="gite.html" class="primary-btn">
+                            Découvrir
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- POURQUOI CHOISIR NOTRE GITE -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">VOTRE SÉJOUR</span>
+                <h2>Tout pour profiter de vos vacances</h2>
+            </div>
+
+            <div class="equipment-grid">
+
+                <article class="equipment-card">
+                    <h3>Un séjour confortable</h3>
+                    <p>
+                        Un espace agréable pour se reposer
+                        et profiter de son séjour.
+                    </p>
+                </article>
+
+                <article class="equipment-card">
+                    <h3>Une réservation simple</h3>
+                    <p>
+                        Envoyez directement votre demande
+                        à la propriétaire.
+                    </p>
+                </article>
+
+                <article class="equipment-card">
+                    <h3>Un contact direct</h3>
+                    <p>
+                        Posez vos questions avant de préparer
+                        votre séjour.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- LOCALISATION -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">NOTRE LOCALISATION</span>
+                <h2>Où se trouve notre gîte ?</h2>
+                <p>
+                    Retrouvez prochainement notre logement
+                    sur une carte interactive.
+                </p>
+            </div>
+
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <h3>Localisation du gîte</h3>
+                    <p>Adresse à renseigner pour afficher la carte.</p>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:25px;">
+                <a href="contact.html" class="secondary-btn">
+                    Nous contacter
+                </a>
+            </div>
+
+        </section>
+
+        <!-- RESERVATION -->
+
+        <section class="contact-section">
+
+            <div>
+                <span class="eyebrow">PRÉPAREZ VOTRE SÉJOUR</span>
+
+                <h2>Prêt à découvrir notre gîte ?</h2>
+
+                <p>
+                    Consultez les informations du logement
+                    et envoyez votre demande de réservation.
+                </p>
+            </div>
+
+            <a href="reservation.html" class="primary-btn">
+                Réserver mon séjour
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a href="index.html" class="logo">
+            MON <span>GÎTE</span>
+        </a>
+
+        <p>© 2026 Mon Gîte - Tous droits réservés.</p>
+
+        <p>
+            <a href="contact.html">Contact</a>
+            ·
+            <a href="avis.html">Avis</a>
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
